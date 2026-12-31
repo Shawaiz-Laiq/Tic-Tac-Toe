@@ -1,0 +1,129 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: rgb(0, 116, 44);
+    font-family: sans-serif;
+}
+
+.main-game{
+    display: flex;
+    justify-content: center;
+}
+
+.box {
+    width: 18vmin;
+    height: 18vmin;
+    background-color: rgba(112, 112, 112, 0.993);
+    border-radius: 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 10vmin;
+    cursor: pointer;
+
+}
+
+.game {
+     width: 70vmin;
+    height: 60vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3vmin
+    ;
+}
+
+.heading {
+    font-size: 12vmin;
+}
+
+.result{
+    height: 50vh;
+}
+
+.btn {
+    font-size: 19vmin;
+}
+
+.con{
+    margin-top: 50vh;
+    font-size: 6vmin;
+}
+
+.btn2 {
+        font-size: 4vmin;
+    width: 20vmin;
+    height: 7vmin;
+    background-color: black;
+    color: white;
+    border-radius: 30px;
+    cursor: pointer;
+    
+}
+
+.hidden {
+    display: none;
+}
+
+
+.usersoble{
+    width: 20vmin;
+    height: 10vmin;
+}
+
+.userFont {
+    font-size: 7vmin;
+    font-weight: 900;
+}
+
+.userscore{
+    width: 30vmin;
+    height: 10vmin;
+}
+
+
+.userO {
+    width: 44vmin;
+    display: flex;
+    font-size: 7vmin;
+}
+
+.userx{
+  background-color: black;
+    width: 13vmin;
+    height: 8vmin;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+
+.userleft {
+        margin-left: 30vmin;
+}
+
+.userxa {
+    color: white;
+    font-size: 4vmin;
+}
+
+.white {
+    color: white;
+}
+.black {
+    color: black;
+}
+
+
+
+@media screen and (width < 600px) {
+ .heading {
+    font-size: 12vmin;
+    margin-top: 25vh;
+}
+
+}
